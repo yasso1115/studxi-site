@@ -3,10 +3,10 @@
  "meeting": "",
  "meeting_at": "2026-12-11T18:02",
  "meeting_link": "https:\/\/voovmeeting.com\/dm\/45iCC7ZRZ1pK",
- "cancel_reason": "",
+ "cancel_reason": "الاجتماع ملغي حداد على ضحايا الوراق",
  "show": {
   "videos": true,
   "kits": true,
-  "community": true
+  "community": false
  }
 }
